@@ -1,0 +1,32 @@
+{
+  "train": {
+    "images": 175,
+    "empty_labels": 5,
+    "reviewed": 175,
+    "objects": {
+      "car": 664,
+      "person": 434,
+      "bicycle": 146
+    }
+  },
+  "val": {
+    "images": 40,
+    "empty_labels": 1,
+    "reviewed": 40,
+    "objects": {
+      "car": 69,
+      "person": 127,
+      "bicycle": 28
+    }
+  },
+  "test": {
+    "images": 35,
+    "empty_labels": 3,
+    "reviewed": 35,
+    "objects": {
+      "car": 84,
+      "person": 54,
+      "bicycle": 17
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "confidence_selected_on_val": 0.3,
+  "baseline_confidence_selected_on_val": 0.2,
+  "mAP50": 0.7518789769858266,
+  "mAP50_95": 0.500708594000699,
+  "precision": 0.6638988380603265,
+  "recall": 0.7710134651719901,
+  "fine_tuned": {
+    "images": 35,
+    "count_mae": 2.057142857142857,
+    "exact_count_accuracy": 0.17142857142857143,
+    "mean_latency_ms": 20.13407428582598,
+    "mae_car": 1.5142857142857142,
+    "mae_person": 0.3142857142857143,
+    "mae_bicycle": 0.22857142857142856
+  },
+  "baseline": {
+    "images": 35,
+    "count_mae": 0.2,
+    "exact_count_accuracy": 0.8,
+    "mean_latency_ms": 19.43830857146947,
+    "mae_car": 0.11428571428571428,
+    "mae_person": 0.05714285714285714,
+    "mae_bicycle": 0.02857142857142857
+  }
+}

@@ -1,0 +1,9 @@
+path: C:/ngay18/K5-L3-Track4-DAY18-BuiNguyenDung-2A202603587-2DPerceptionVisionApp/dataset
+train: images/train
+val: images/val
+test: images/test
+nc: 3
+names:
+  0: car
+  1: person
+  2: bicycle

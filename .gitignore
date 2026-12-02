@@ -6,3 +6,16 @@ runs/
 .env
 dataset/labels/*.cache
 /yolo26n.pt
+
+# TrafficVision generated files
+__pycache__/
+*.pyc
+*.bak
+.venv/
+venv/
+.env
+runs/
+yolo26n.pt
+dataset/images/
+dataset/labels/*.cache
+dataset/labels/**/*.cache

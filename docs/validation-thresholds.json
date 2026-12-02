@@ -1,0 +1,26 @@
+[
+  {
+    "confidence": 0.15,
+    "count_mae": 5.875
+  },
+  {
+    "confidence": 0.2,
+    "count_mae": 4.275
+  },
+  {
+    "confidence": 0.25,
+    "count_mae": 3.0
+  },
+  {
+    "confidence": 0.3,
+    "count_mae": 2.275
+  },
+  {
+    "confidence": 0.4,
+    "count_mae": 2.275
+  },
+  {
+    "confidence": 0.5,
+    "count_mae": 2.3
+  }
+]
